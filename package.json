@@ -1,9 +1,11 @@
 {
-  "name": "blockwise-server",
+  "name": "suitlease-server",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node init && node index.js",
+    "dev": "node init && node --watch --watch-path=src --watch-path=index.js --watch-path=.env index.js",
+    "test": "node --test --test-isolation=none"
   },
   "keywords": [],
   "author": "",
@@ -13,8 +15,14 @@
     "cors": "^2.8.5",
     "dotenv": "^17.2.0",
     "express": "^5.1.0",
-    "firebase-admin": "^13.8.0",
-    "mongodb": "^6.17.0",
-    "stripe": "^18.3.0"
+    "firebase-admin": "^14.7.0",
+    "helmet": "^9.0.0",
+    "mongodb": "^8.0.0",
+    "sharp": "^0.35.6",
+    "stripe": "^18.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
   }
 }
